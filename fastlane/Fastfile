@@ -69,7 +69,7 @@ platform :ios do
         last_name: "Bobryk",
         phone_number: "+380668562147",
         email_address: "bobryk88vad@icloud.com",
-        notes: "App does not require any special access or configuration to be reviewed."
+        notes: "The app does not require login or special setup."
       },
       reject_if_possible: false,
       run_precheck_before_submit: false,
@@ -120,7 +120,8 @@ platform :ios do
         next
       end
 
-      # Отримуємо або створюємо screenshot set для iPhone 6.5"
+      # Отримуємо або створюємо screenshot set для великих iPhone
+      # (тип APP_IPHONE_67 — спільний слот 6.7"/6.9"; приймає 1290x2796 і 1320x2868)
       screenshot_sets = localization.get_app_screenshot_sets
 
       # Видаляємо старі скріншоти
@@ -132,11 +133,11 @@ platform :ios do
       end
 
       # Знаходимо або створюємо потрібний set
-      target_set = screenshot_sets.find { |s| s.screenshot_display_type == "APP_IPHONE_69" }
+      target_set = screenshot_sets.find { |s| s.screenshot_display_type == "APP_IPHONE_67" }
       if target_set.nil?
-        UI.message("  Creating APP_IPHONE_69 set for #{lang}...")
+        UI.message("  Creating APP_IPHONE_67 set for #{lang}...")
         target_set = localization.create_app_screenshot_set(
-          attributes: { "screenshotDisplayType" => "APP_IPHONE_69" }
+          attributes: { "screenshotDisplayType" => "APP_IPHONE_67" }
         )
       end
 
