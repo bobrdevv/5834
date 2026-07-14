@@ -69,7 +69,7 @@ platform :ios do
         last_name: "Bobryk",
         phone_number: "+380668562147",
         email_address: "bobryk88vad@icloud.com",
-        notes: "Nothing special is required to review the app."
+        notes: "No additional information needed for review."
       },
       reject_if_possible: false,
       run_precheck_before_submit: false,
