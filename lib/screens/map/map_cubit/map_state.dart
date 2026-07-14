@@ -1,0 +1,3 @@
+class MapState {
+  const MapState();
+}

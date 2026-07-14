@@ -1,0 +1,3 @@
+class UpgradesState {
+  const UpgradesState();
+}

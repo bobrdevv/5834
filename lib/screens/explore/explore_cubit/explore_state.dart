@@ -1,0 +1,3 @@
+class ExploreState {
+  const ExploreState();
+}

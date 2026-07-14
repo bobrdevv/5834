@@ -1,0 +1,3 @@
+class JournalState {
+  const JournalState();
+}

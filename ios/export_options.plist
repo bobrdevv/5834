@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- App Store Connect distribution -->
+	<key>method</key>
+	<string>app-store</string>
+	<key>teamID</key>
+  	<string>BYUP9RF3J7</string>
+	<key>uploadSymbols</key>
+	<true/>
+	<key>uploadBitcode</key>
+	<false/>
+	<key>provisioningProfiles</key>
+    <dict>
+    <key>com.biwteassgb.worker</key>
+    <string>anglera</string> <!-- Integration Developer Key-->
+  </dict>
+</dict>
+</plist>
